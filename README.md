@@ -4,6 +4,8 @@ An [Omarchy](https://omarchy.org/) shell plugin for bringing back minimized wind
 
 It works with Omarchy's own minimize: **Super + M** (or the minimize button) sends a window to the dock, and Maximus lets you get it back without reaching for the mouse.
 
+![The Maximus picker showing three minimized windows with live previews](assets/screenshot.png)
+
 ## Requirements
 
 - Omarchy 4.6 or later (the Lua Hyprland config and the Quickshell-based Omarchy shell)
