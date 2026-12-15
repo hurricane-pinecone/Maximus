@@ -16,13 +16,14 @@ It works with Omarchy's own minimize: **Super + M** (or the minimize button) sen
 omarchy plugin add https://github.com/hurricane-pinecone/Maximus.git --enable
 ```
 
-This clones the plugin into `~/.config/omarchy/plugins/maximus/` and enables it in `~/.config/omarchy/shell.json`.
+Omarchy warns that plugins run unsandboxed and asks you to confirm before it clones anything. It then installs the plugin to `~/.config/omarchy/plugins/maximus/` and enables it in `~/.config/omarchy/shell.json`. Add `--yes` to skip the prompt, for example in a script.
 
 <details>
 <summary>Manual install</summary>
 
 ```bash
 git clone https://github.com/hurricane-pinecone/Maximus.git ~/.config/omarchy/plugins/maximus
+omarchy-shell shell rescanPlugins
 omarchy plugin enable maximus
 ```
 
