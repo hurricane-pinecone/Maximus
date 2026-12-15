@@ -1,10 +1,10 @@
 # Maximus
 
-An [Omarchy](https://omarchy.org/) shell plugin for bringing back minimized windows. Press a key and a picker opens, showing a live preview of every minimized window. Pick one and it returns to the workspace in front of you, focused and on top. If only one window is minimized, there's nothing to pick, so the shortcut brings it straight back without opening the picker.
+An [Omarchy](https://omarchy.org/) shell plugin for bringing back minimized windows. Press a key and a picker opens, showing a preview of every minimized window. Pick one and it returns to the workspace in front of you, focused and on top. If only one window is minimized, there's nothing to pick, so the shortcut brings it straight back without opening the picker.
 
 It works with Omarchy's own minimize: **Super + M** (or the minimize button) sends a window to the dock, and Maximus lets you get it back without reaching for the mouse.
 
-![The Maximus picker showing three minimized windows with live previews](assets/screenshot.png)
+![The Maximus picker showing three minimized windows with previews](assets/screenshot.png)
 
 ## Requirements
 
