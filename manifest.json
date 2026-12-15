@@ -6,5 +6,5 @@
   "author": "Jimmy Couch",
   "description": "Keyboard picker for minimized windows, with previews",
   "kinds": ["overlay"],
-  "entryPoints": { "overlay": "Minimized.qml" }
+  "entryPoints": { "overlay": "Maximus.qml" }
 }
