@@ -56,6 +56,8 @@ omarchy-shell shell toggle maximus '{}'
 | 1–9 | Restore that window directly |
 | Esc | Close the picker |
 
+If only one window is minimized, the shortcut skips the picker and restores that window straight away.
+
 The picker follows your Omarchy theme: it uses the same colors and fonts as the Omarchy menu.
 
 ## Updating and removing

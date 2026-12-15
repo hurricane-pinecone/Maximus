@@ -15,7 +15,8 @@ import qs.Ui
 //   Esc                      close
 //
 // Restoring works like a click in the dock: the window comes back to the
-// workspace in front of you, focused and on top.
+// workspace in front of you, focused and on top. With only one window
+// minimized, opening the picker restores it straight away.
 Item {
   id: root
 
@@ -72,6 +73,11 @@ Item {
   function open(payloadJson) {
     root.selectedIndex = 0
     root.refresh()
+    // Nothing to pick between: bring the one window straight back.
+    if (root.windows.length === 1) {
+      root.restore(0)
+      return
+    }
     root.opened = true
     Qt.callLater(function() { keyCatcher.forceActiveFocus() })
   }
