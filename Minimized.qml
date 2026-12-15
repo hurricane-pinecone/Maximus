@@ -6,7 +6,7 @@ import qs.Commons
 import qs.Commons as Commons
 import qs.Ui
 
-// Minimized windows: a keyboard picker for the windows Super + M sent to the
+// Maximus: a keyboard picker for the windows Super + M sent to the
 // dock (they wait on special:minimized), each with a preview.
 //
 //   ← → / Tab / Shift+Tab   move        ↑ ↓   move a row
@@ -50,7 +50,7 @@ Item {
   property int maxColumns: Math.max(1, Math.floor((panel.width - Style.gapsOut * 4 - contentMargin * 2) / (tileWidth + Style.spacing.md)))
   property int columns: Math.max(1, Math.min(4, maxColumns, windows.length))
 
-  readonly property string pluginId: (manifest && manifest.id) || "jimmy.minimized"
+  readonly property string pluginId: (manifest && manifest.id) || "maximus"
 
   function isMinimized(toplevel) {
     return !!toplevel && !!toplevel.workspace && toplevel.workspace.name === "special:minimized"
@@ -173,7 +173,7 @@ Item {
   OverlayWindow {
     id: panel
     shown: root.opened
-    WlrLayershell.namespace: "jimmy-minimized"
+    WlrLayershell.namespace: "maximus"
 
     Rectangle {
       anchors.fill: parent

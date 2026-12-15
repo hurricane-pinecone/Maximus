@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "id": "jimmy.minimized",
-  "name": "Minimized windows",
+  "id": "maximus",
+  "name": "Maximus",
   "version": "1.0.0",
-  "author": "jimmy",
+  "author": "Jimmy Couch",
   "description": "Keyboard picker for minimized windows, with previews",
   "kinds": ["overlay"],
   "entryPoints": { "overlay": "Minimized.qml" }
